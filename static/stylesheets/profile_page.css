@@ -480,8 +480,8 @@ footer {
 }
 
 .ai-chat-container {
-    width: 60vw;
-    height: 40vw;
+    width: 65vw;
+    height: 45vw;
     align-self: center;
     margin-left: auto;
     margin-right: auto;
@@ -508,6 +508,17 @@ footer {
     font-weight: bold;
 }
 
+.chat_messages_grid {
+    background: forestgreen;
+    width: 95%;
+    height: 80%;
+    position: relative;
+    margin-top: 1vw;
+    margin-bottom: 1vw;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .model-label {
     margin-top: auto;
     margin-bottom: auto;
@@ -522,10 +533,15 @@ footer {
     margin-left: 0.25vw;
 }
 
-#user-chat-field {
-
+.chat_user_inputs {
+    background: #7bc7ff;
 }
 
-.user-chat-submit-btn {
+#user-chat-field {
+    width: 90%;
+    max-width: 90%;
+}
+
+.user_chat_submit_btn {
 
 }
