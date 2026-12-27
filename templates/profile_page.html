@@ -98,29 +98,28 @@
                 <h2 class="chat-label">Chat</h2>
                 <label class="model-label" for="ai-model-select">Model: </label>
                 <select class="ai-model-dropdown" name="ai-model" id="ai-model-select" onchange="setModel()">
-                    <option value="gpt-6-astra">GPT 6 Astra</option>
-                    <option value="gpt-6-sol">GPT 6 Sol</option>
                     <option value="gpt-6-luna">GPT 6 Luna</option>
+                    <option value="gpt-6-sol">GPT 6 Sol</option>
+                    <option value="gpt-6-astra">GPT 6 Astra</option>
 
                     <option value="gpt-5.6-luna">GPT 5.6 Luna</option>
                     <option value="gpt-5.6-terra">GPT 5.6 Terra</option>
                     <option value="gpt-5.6-sol">GPT 5.6 Sol</option>
 
-                    <option value="gpt-5.5-pro">GPT 5.5 Pro</option>
                     <option value="gpt-5.5">GPT 5.5</option>
+                    <option value="gpt-5.5-pro">GPT 5.5 Pro</option>
 
-                    <option value="gpt-5.4-pro">GPT 5.4 Pro</option>
-                    <option value="gpt-5.4">GPT 5.4</option>
-                    <option value="gpt-5.4-mini">GPT 5.4 Mini</option>
                     <option value="gpt-5.4-nano">GPT 5.4 Nano</option>
+                    <option value="gpt-5.4-mini">GPT 5.4 Mini</option>
+                    <option value="gpt-5.4">GPT 5.4</option>
+                    <option value="gpt-5.4-pro">GPT 5.4 Pro</option>
                 </select>
             </div>
-            <div class="chat-messages-grid">
-
+            <div class="chat_messages_grid">
             </div>
-            <div class="chat-user-inputs">
+            <div class="chat_user_inputs">
                 <input type="text" value="" id="user-chat-field">
-                <button class="user-chat-submit-btn" onclick="sendUserMessage()">Submit</button>
+                <button class="user_chat_submit_btn" onclick="sendUserMessage()">=></button>
             </div>
         </div>
 
