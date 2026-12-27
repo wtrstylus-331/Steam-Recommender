@@ -61,7 +61,8 @@ class SteamWebInstance:
                              app_ids_filter: int = 0,
                              include_free_sub: bool = False,
                              language: str = "en-us",
-                             include_extra_appinfo: bool = True) -> dict:
+                             include_extra_appinfo: bool = True,
+                             include_all_free_games: bool = True) -> dict:
         return self.web_api.call(
             'IPlayerService.GetOwnedGames',
             key=self.api_key,
@@ -72,7 +73,9 @@ class SteamWebInstance:
             include_free_sub=include_free_sub,
             language=language,
             include_extended_appinfo=include_extra_appinfo,
-            skip_unvetted_apps=True # optional method parameter
+            skip_unvetted_apps=True, # optional method parameter
+            include_family_licenses=False,
+            include_all_free_games=include_all_free_games
         )
 
 # def genres_from_appid(appid: int) -> Union[list[dict], None]:
