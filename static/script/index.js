@@ -13,6 +13,7 @@ function focus_out() {
 async function validate_url() {
     let text = document.getElementById('steam_url_input').value.trim()
     let err_label = document.getElementById('err_url_label')
+    let load_label = document.getElementById('loading_label')
 
     let jsonResponse = await req();
 
@@ -36,6 +37,9 @@ async function validate_url() {
         err_label.offsetWidth
         err_label.style.animation = 'show_invalid_label 1s normal forwards'
     } else {
+        load_label.style.animation = 'none'
+        load_label.offsetWidth
+        load_label.style.animation = 'show_loading_label 0.75s normal forwards'
         window.location.href = `/profile/?url=${encodeURIComponent(text)}`
     }
 }
