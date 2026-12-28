@@ -215,6 +215,51 @@ body {
     user-select: none;
 }
 
+.loading-label {
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(45deg, #5132ad, #42a3e4);
+    background-clip: text;
+    color: transparent;
+    font-weight: bolder;
+    text-shadow: rgba(255, 255, 255, 0.25) 0 0 3px;
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+.loading-label h2::before {
+    content: "Loading";
+    animation: loading_dots 1s infinite steps(1);
+}
+
+@keyframes loading_dots {
+    0%, 24% {
+        content: "Loading";
+    }
+    25%, 49% {
+        content: "Loading.";
+    }
+    50%, 74% {
+        content: "Loading..";
+    }
+    75%, 100% {
+        content: "Loading...";
+    }
+}
+
+@keyframes show_loading_label {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 100%;
+    }
+}
+
 .invalid-label {
     background: linear-gradient(45deg, #b40b04, #b43922);
     background-clip: text;
