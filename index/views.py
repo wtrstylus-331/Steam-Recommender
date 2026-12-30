@@ -157,11 +157,12 @@ def profile(request):
                            and steam_profile_instance.playingGame else 0)
     game_name: str = steam_profile_instance.playingGameName
 
-    recent_details: list[dict] = [
-        misc_app_details(x)
-        for x in steam_profile_instance.displayed_recent_games if x.get_playtime_hrs() > 1.0
-    ]
-    steam_instance.set_relevant_recent_data(recent_details)
+    # these lines are the main bottleneck when transitioning to profile page
+    # recent_details: list[dict] = [
+    #     misc_app_details(x)
+    #     for x in steam_profile_instance.displayed_recent_games if x.get_playtime_hrs() > 1.0
+    # ]
+    # steam_instance.set_relevant_recent_data(recent_details)
     pprint.pprint(steam_instance.relevant_recent_data)
 
     context = {
