@@ -1,3 +1,7 @@
+window.addEventListener('pageshow', () => {
+    document.getElementById('loading_label').style.animation = 'none';
+});
+
 function focus_in() {
     //console.log("in")
     document.getElementById("ext_display").style.opacity = 1
@@ -39,7 +43,7 @@ async function validate_url() {
     } else {
         load_label.style.animation = 'none'
         load_label.offsetWidth
-        load_label.style.animation = 'show_loading_label 0.75s normal forwards'
+        load_label.style.animation = 'show_loading_label 0.25s normal forwards'
         window.location.href = `/profile/?url=${encodeURIComponent(text)}`
     }
 }
